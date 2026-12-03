@@ -16,8 +16,10 @@ import os
 
 # The entry: U+1FAE0 MELTING FACE.
 # Picked because it is a mood, not a symbol: every trader has felt
-# their stack soften and slide away, and the face is funny precisely
-# because it is painful. It needs no caption and no explanation —
+# their stack soften and slide away, and the face lands as a joke
+# precisely because the pain behind it is real. A skull says dead and
+# done; a melting face says the value is still coming undone right
+# now, in front of you. It needs no caption and no explanation —
 # anyone who has watched a wallet melt reads it in one glance.
 EMOJI = "\U0001fae0"
 
